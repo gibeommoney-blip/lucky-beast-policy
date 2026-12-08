@@ -22,7 +22,7 @@
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:var(--bg); color:var(--ink);
-    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
     font-size:16.5px; line-height:1.78; letter-spacing:-0.01em;
     padding:0 0 calc(48px + env(safe-area-inset-bottom));
   }
@@ -52,7 +52,12 @@
   li{margin:4px 0}
   .k{font-weight:700}
   .sub-t{color:var(--sub); font-size:14.5px}
-  table{width:100%; border-collapse:collapse; font-size:14.5px; margin-top:10px}
+  .items{display:grid; gap:9px; margin-top:12px}
+  .item{border:1px solid var(--line); border-radius:12px; padding:12px 14px; background:var(--bg)}
+  .item .t{font-weight:700; margin:0 0 6px; font-size:15.5px}
+  .item .r{display:flex; gap:10px; padding:2px 0; font-size:15px; line-height:1.6}
+  .item .r span{flex:0 0 5.4em; color:var(--sub); font-size:13.5px; padding-top:2px}
+  .item .r b{font-weight:600}
   th,td{text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:top}
   th{color:var(--sub); font-weight:600; font-size:13px; white-space:nowrap}
   tr:last-child td{border-bottom:0}
@@ -115,21 +120,32 @@
 
   <div class="card">
     <h2><span class="num">3</span>보관 및 파기</h2>
-    <table>
-      <tr><th>정보</th><th>보관 위치</th><th>보관 기간</th><th>파기 방법</th></tr>
-      <tr><td>게임 진행 정보</td><td>이용자 기기</td><td>앱 삭제 시까지</td><td>앱 삭제·데이터 삭제</td></tr>
-      <tr><td>구매 기록</td><td>이용자 기기 + Google Play</td><td>Google 정책에 따름</td><td>Google Play 계정에서 관리</td></tr>
-      <tr><td>광고 ID</td><td>Google (개발자 미보관)</td><td>Google 정책에 따름</td><td>기기 설정에서 재설정·맞춤 광고 해제</td></tr>
-    </table>
+    <div class="items">
+      <div class="item"><p class="t">게임 진행 정보</p>
+        <div class="r"><span>보관 위치</span><b>이용자 기기</b></div>
+        <div class="r"><span>보관 기간</span>앱 삭제 시까지</div>
+        <div class="r"><span>파기 방법</span>앱 삭제·데이터 삭제</div></div>
+      <div class="item"><p class="t">구매 기록</p>
+        <div class="r"><span>보관 위치</span>이용자 기기 + Google Play</div>
+        <div class="r"><span>보관 기간</span>Google 정책에 따름</div>
+        <div class="r"><span>파기 방법</span>Google Play 계정에서 관리</div></div>
+      <div class="item"><p class="t">광고 ID</p>
+        <div class="r"><span>보관 위치</span>Google (개발자 미보관)</div>
+        <div class="r"><span>보관 기간</span>Google 정책에 따름</div>
+        <div class="r"><span>파기 방법</span>기기 설정에서 재설정·맞춤 광고 해제</div></div>
+    </div>
   </div>
 
   <div class="card">
     <h2><span class="num">4</span>제3자 제공 및 처리위탁</h2>
-    <table>
-      <tr><th>대상</th><th>목적</th><th>제공 항목</th></tr>
-      <tr><td>Google LLC (AdMob)</td><td>광고 게재</td><td>광고 ID, 기기·앱 정보, 대략적 지역</td></tr>
-      <tr><td>Google LLC (Google Play 결제)</td><td>인앱결제 처리</td><td>결제·영수증 정보(개발자 미보관)</td></tr>
-    </table>
+    <div class="items">
+      <div class="item"><p class="t">Google LLC (AdMob)</p>
+        <div class="r"><span>목적</span>광고 게재</div>
+        <div class="r"><span>제공 항목</span>광고 ID, 기기·앱 정보, 대략적 지역</div></div>
+      <div class="item"><p class="t">Google LLC (Google Play 결제)</p>
+        <div class="r"><span>목적</span>인앱결제 처리</div>
+        <div class="r"><span>제공 항목</span>결제·영수증 정보(개발자 미보관)</div></div>
+    </div>
     <p style="margin-top:12px">그 밖의 제3자에게 개인정보를 판매하거나 제공하지 않습니다.</p>
   </div>
 
