@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08070f">
+<title>스타폴 서바이버 안내 · Lucky Beast Studio</title>
+<meta name="description" content="스타폴 서바이버(Starfall Survivor)의 개인정보처리방침·이용약관·데이터 안내 바로가기.">
+<link rel="canonical" href="https://gibeommoney-blip.github.io/lucky-beast-policy/starfall/index.html">
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#ffffff; --ink:#151827; --sub:#5b6076; --line:#e3e6f0;
+    --accent:#6d4dff; --accent-soft:#efecff; --warn:#b45309; --warn-soft:#fff7ed;
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#08070f; --card:#141227; --ink:#eef0fa; --sub:#a4a6c4; --line:#26243c;
+      --accent:#a78bff; --accent-soft:#1d1a34; --warn:#fbbf24; --warn-soft:#241d10;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    font-size:16.5px; line-height:1.78; letter-spacing:-0.01em;
+    padding:0 0 calc(48px + env(safe-area-inset-bottom));
+  }
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--accent) 35%, transparent); word-break:break-all}
+  a:active{opacity:.7}
+  header{
+    background:
+      radial-gradient(120% 90% at 85% -10%, rgba(124,92,255,.45) 0%, rgba(124,92,255,0) 55%),
+      radial-gradient(90% 70% at 10% 110%, rgba(56,189,248,.22) 0%, rgba(56,189,248,0) 60%),
+      linear-gradient(160deg,#221a45 0%,#120f26 58%,#08070f 100%);
+    color:#fff; padding:34px 20px 26px;
+  }
+  header .inner{max-width:760px; margin:0 auto}
+  .brand{display:flex; align-items:center; gap:10px; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:#b4a4ff; font-weight:700}
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:#a78bff; box-shadow:0 0 12px #a78bff}
+  header h1{margin:12px 0 6px; font-size:26px; line-height:1.32; letter-spacing:-0.02em; font-weight:800}
+  header p{margin:0; color:#bcb8dc; font-size:14px}
+  nav{max-width:760px; margin:0 auto; padding:14px 20px 0; display:flex; gap:8px; flex-wrap:wrap}
+  nav a{border:1px solid var(--line); background:var(--card); color:var(--sub); padding:7px 13px; border-radius:999px; font-size:13.5px; font-weight:600}
+  nav a.on{background:var(--accent-soft); border-color:color-mix(in srgb,var(--accent) 40%, transparent); color:var(--accent)}
+  main{max-width:760px; margin:0 auto; padding:20px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 20px; margin:0 0 14px; box-shadow:0 1px 2px rgba(16,20,40,.04)}
+  .meta{display:flex; flex-wrap:wrap; gap:8px 18px; font-size:13.5px; color:var(--sub); padding:0 2px 6px}
+  .meta b{color:var(--ink); font-weight:700}
+  h2{font-size:17.5px; margin:0 0 10px; letter-spacing:-0.02em}
+  h2 .num{display:inline-flex; align-items:center; justify-content:center; min-width:24px; height:24px; padding:0 6px; margin-right:9px; border-radius:7px; background:var(--accent-soft); color:var(--accent); font-size:12.5px; font-weight:800; vertical-align:1px}
+  p{margin:0 0 10px}
+  p:last-child{margin-bottom:0}
+  ul{margin:6px 0 0; padding-left:19px}
+  li{margin:4px 0}
+  .k{font-weight:700}
+  .sub-t{color:var(--sub); font-size:14.5px}
+  .items{display:grid; gap:9px; margin-top:12px}
+  .item{border:1px solid var(--line); border-radius:12px; padding:12px 14px; background:var(--bg)}
+  .item .t{font-weight:700; margin:0 0 6px; font-size:15.5px}
+  .item .r{display:flex; gap:10px; padding:2px 0; font-size:15px; line-height:1.6}
+  .item .r span{flex:0 0 5.4em; color:var(--sub); font-size:13.5px; padding-top:2px}
+  .item .r b{font-weight:600}
+  .note{background:var(--accent-soft); border-radius:12px; padding:14px 16px; font-size:14.5px; margin:0}
+  .warn{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:14.5px}
+  .warn b{color:var(--warn)}
+  .contact{font-size:16px}
+  .tiles{display:grid; gap:10px; margin-top:12px}
+  .tile{display:block; border:1px solid var(--line); border-radius:13px; padding:14px 16px; background:var(--card); color:var(--ink); border-bottom-width:1px}
+  .tile .h{font-weight:700; margin:0 0 3px; font-size:16px; color:var(--ink)}
+  .tile .d{color:var(--sub); font-size:14px; margin:0}
+  .tile .ar{float:right; color:var(--accent); font-weight:700}
+  footer{max-width:760px; margin:6px auto 0; padding:18px 20px 0; color:var(--sub); font-size:13px; line-height:1.7}
+  footer a{color:var(--sub); border-bottom-color:var(--line)}
+  @media (min-width:720px){ body{font-size:17px} header{padding:46px 24px 34px} header h1{font-size:31px} main{padding:26px 24px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <div class="brand"><span class="dot"></span>Lucky Beast Studio</div>
+    <h1>스타폴 서바이버 안내</h1>
+    <p>Starfall Survivor · Lucky Beast Studio</p>
+  </div>
+</header>
+
+<nav>
+  <a class="" href="privacy.html">개인정보처리방침</a>
+  <a class="" href="terms.html">이용약관</a>
+  <a class="" href="data.html">계정·데이터 안내</a>
+</nav>
+
+<main>
+  <div class="meta"><span>시행일 <b>2026년 12월 10일</b></span><span>개발자 <b>Lucky Beast Studio</b></span><span>앱 <b>스타폴 서바이버</b></span></div>
+
+  <div class="card">
+    <p>스타폴 서바이버(Starfall Survivor)의 공개 안내 페이지입니다. 개발자는 <span class="k">Lucky Beast Studio</span>이며, 문의는 <a href="mailto:gibeom8733@gmail.com">gibeom8733@gmail.com</a>로 받습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">+</span>바로가기</h2>
+    <div class="tiles">
+      <a class="tile" href="privacy.html"><span class="ar">→</span><p class="h">개인정보처리방침</p><p class="d">수집 항목, 보관·파기, 제3자 제공, 아동 보호</p></a>
+      <a class="tile" href="terms.html"><span class="ar">→</span><p class="h">이용약관</p><p class="d">서비스 내용, 게임 데이터, 결제·환불, 금지 행위</p></a>
+      <a class="tile" href="data.html"><span class="ar">→</span><p class="h">계정·데이터 안내</p><p class="d">계정 없는 게임, 기기 저장, 백업·삭제 방법</p></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">+</span>한눈에</h2>
+    <ul>
+      <li>회원가입·로그인 없이 플레이하는 게임입니다.</li>
+      <li>게임 진행 정보는 기기 안에만 저장되고 개발자 서버로 보내지 않습니다.</li>
+      <li>광고는 Google AdMob, 결제는 Google Play 결제를 사용합니다.</li>
+      <li>개발자는 이름·전화번호·주소 같은 개인정보를 직접 수집하지 않습니다.</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Lucky Beast Studio · 스타폴 서바이버 (Starfall Survivor)</p>
+  <p><a href="terms.html">이용약관</a> · <a href="data.html">계정·데이터 안내</a> · <a href="../index.html">럭키 비스트 정책</a></p>
+</footer>
+</body>
+</html>

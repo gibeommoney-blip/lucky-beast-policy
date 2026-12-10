@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08070f">
+<title>스타폴 서바이버 개인정보처리방침 · Lucky Beast Studio</title>
+<meta name="description" content="스타폴 서바이버(Starfall Survivor)의 개인정보처리방침입니다. 개발자 Lucky Beast Studio.">
+<link rel="canonical" href="https://gibeommoney-blip.github.io/lucky-beast-policy/starfall/privacy.html">
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#ffffff; --ink:#151827; --sub:#5b6076; --line:#e3e6f0;
+    --accent:#6d4dff; --accent-soft:#efecff; --warn:#b45309; --warn-soft:#fff7ed;
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#08070f; --card:#141227; --ink:#eef0fa; --sub:#a4a6c4; --line:#26243c;
+      --accent:#a78bff; --accent-soft:#1d1a34; --warn:#fbbf24; --warn-soft:#241d10;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    font-size:16.5px; line-height:1.78; letter-spacing:-0.01em;
+    padding:0 0 calc(48px + env(safe-area-inset-bottom));
+  }
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--accent) 35%, transparent); word-break:break-all}
+  a:active{opacity:.7}
+  header{
+    background:
+      radial-gradient(120% 90% at 85% -10%, rgba(124,92,255,.45) 0%, rgba(124,92,255,0) 55%),
+      radial-gradient(90% 70% at 10% 110%, rgba(56,189,248,.22) 0%, rgba(56,189,248,0) 60%),
+      linear-gradient(160deg,#221a45 0%,#120f26 58%,#08070f 100%);
+    color:#fff; padding:34px 20px 26px;
+  }
+  header .inner{max-width:760px; margin:0 auto}
+  .brand{display:flex; align-items:center; gap:10px; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:#b4a4ff; font-weight:700}
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:#a78bff; box-shadow:0 0 12px #a78bff}
+  header h1{margin:12px 0 6px; font-size:26px; line-height:1.32; letter-spacing:-0.02em; font-weight:800}
+  header p{margin:0; color:#bcb8dc; font-size:14px}
+  nav{max-width:760px; margin:0 auto; padding:14px 20px 0; display:flex; gap:8px; flex-wrap:wrap}
+  nav a{border:1px solid var(--line); background:var(--card); color:var(--sub); padding:7px 13px; border-radius:999px; font-size:13.5px; font-weight:600}
+  nav a.on{background:var(--accent-soft); border-color:color-mix(in srgb,var(--accent) 40%, transparent); color:var(--accent)}
+  main{max-width:760px; margin:0 auto; padding:20px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 20px; margin:0 0 14px; box-shadow:0 1px 2px rgba(16,20,40,.04)}
+  .meta{display:flex; flex-wrap:wrap; gap:8px 18px; font-size:13.5px; color:var(--sub); padding:0 2px 6px}
+  .meta b{color:var(--ink); font-weight:700}
+  h2{font-size:17.5px; margin:0 0 10px; letter-spacing:-0.02em}
+  h2 .num{display:inline-flex; align-items:center; justify-content:center; min-width:24px; height:24px; padding:0 6px; margin-right:9px; border-radius:7px; background:var(--accent-soft); color:var(--accent); font-size:12.5px; font-weight:800; vertical-align:1px}
+  p{margin:0 0 10px}
+  p:last-child{margin-bottom:0}
+  ul{margin:6px 0 0; padding-left:19px}
+  li{margin:4px 0}
+  .k{font-weight:700}
+  .sub-t{color:var(--sub); font-size:14.5px}
+  .items{display:grid; gap:9px; margin-top:12px}
+  .item{border:1px solid var(--line); border-radius:12px; padding:12px 14px; background:var(--bg)}
+  .item .t{font-weight:700; margin:0 0 6px; font-size:15.5px}
+  .item .r{display:flex; gap:10px; padding:2px 0; font-size:15px; line-height:1.6}
+  .item .r span{flex:0 0 5.4em; color:var(--sub); font-size:13.5px; padding-top:2px}
+  .item .r b{font-weight:600}
+  .note{background:var(--accent-soft); border-radius:12px; padding:14px 16px; font-size:14.5px; margin:0}
+  .warn{background:var(--warn-soft); border-radius:12px; padding:14px 16px; font-size:14.5px}
+  .warn b{color:var(--warn)}
+  .contact{font-size:16px}
+  .tiles{display:grid; gap:10px; margin-top:12px}
+  .tile{display:block; border:1px solid var(--line); border-radius:13px; padding:14px 16px; background:var(--card); color:var(--ink); border-bottom-width:1px}
+  .tile .h{font-weight:700; margin:0 0 3px; font-size:16px; color:var(--ink)}
+  .tile .d{color:var(--sub); font-size:14px; margin:0}
+  .tile .ar{float:right; color:var(--accent); font-weight:700}
+  footer{max-width:760px; margin:6px auto 0; padding:18px 20px 0; color:var(--sub); font-size:13px; line-height:1.7}
+  footer a{color:var(--sub); border-bottom-color:var(--line)}
+  @media (min-width:720px){ body{font-size:17px} header{padding:46px 24px 34px} header h1{font-size:31px} main{padding:26px 24px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <div class="brand"><span class="dot"></span>Lucky Beast Studio</div>
+    <h1>스타폴 서바이버 개인정보처리방침</h1>
+    <p>Starfall Survivor · 서바이벌 슈팅 · Android</p>
+  </div>
+</header>
+
+<nav>
+  <a class="on" href="privacy.html">개인정보처리방침</a>
+  <a class="" href="terms.html">이용약관</a>
+  <a class="" href="data.html">계정·데이터 안내</a>
+</nav>
+
+<main>
+  <div class="meta"><span>시행일 <b>2026년 12월 10일</b></span><span>개발자 <b>Lucky Beast Studio</b></span><span>앱 <b>스타폴 서바이버</b></span><span>패키지 <b>com.luckybeaststudio.starfallsurvivor</b></span></div>
+
+  <div class="card">
+    <p>스타폴 서바이버(이하 “게임”)는 <span class="k">Lucky Beast Studio</span>(이하 “개발자”)가 제공하며, 이용자의 개인정보를 소중히 다루고 아래와 같이 처리합니다.</p>
+    <p class="sub-t">이 방침은 Google Play 스토어에 등록되는 스타폴 서바이버 앱과 게임 내 설정 화면에서 확인할 수 있는 내용과 같습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">1</span>수집·이용하는 정보</h2>
+    <p><span class="k">게임 진행 정보(기기 내 저장)</span><br>
+    스테이지 진행도, 보유 기체·장비·칩, 재화(골드·보석·코어), 도감·강화 수치, 최고 기록, 언어와 설정은 <span class="k">이용자 기기 안에만 저장</span>되며 개발자 서버로 전송되지 않습니다. 게임은 회원가입·로그인 없이 동작하고, 개발자는 게임 진행 정보를 보관하는 자체 서버를 운영하지 않습니다. 앱을 삭제하거나 기기의 앱 데이터를 지우면 함께 삭제됩니다.</p>
+
+    <p style="margin-top:14px"><span class="k">광고(Google AdMob)</span><br>
+    게임은 보상형 광고(부활, 리롤, 전체 획득, 골드 2배 등)를 제공하기 위해 Google AdMob을 사용합니다. 광고를 표시하는 과정에서 <span class="k">광고 식별자(광고 ID)</span>, 기기·앱 정보(기기 모델, OS 버전, 앱 버전, 언어), 대략적인 위치(국가·지역 단위), IP 주소 등이 Google에 전달될 수 있습니다. 이는 광고 게재, 빈도 제한, 부정 클릭 방지, 광고 성과 측정 목적이며, 해당 정보의 처리는 Google의 개인정보처리방침(<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>)을 따릅니다.</p>
+
+    <p style="margin-top:14px"><span class="k">결제(Google Play 인앱결제)</span><br>
+    유료 아이템·월정액 상품 결제는 <span class="k">Google Play 결제 시스템</span>을 통해 이루어집니다. 신용카드·계좌 등 결제 수단 정보는 Google이 처리하며, 게임은 결제 수단 정보를 받거나 저장하지 않습니다. 게임에는 구매한 상품의 종류(상품 ID)와 구매 여부만 기록되어 아이템 지급·복원에 사용됩니다.</p>
+
+    <p style="margin-top:14px"><span class="k">Google Play Games(선택)</span><br>
+    게임은 리더보드·업적에 Google Play Games를 사용할 수 있습니다. 이용자가 Play Games 로그인을 선택하면 <span class="k">플레이어 ID, 게이머 태그(닉네임), 게임 점수</span>가 Google에 전송되어 순위가 표시됩니다. 로그인하지 않아도 게임의 모든 기능을 이용할 수 있으며, 현재 버전의 주간 순위는 <span class="k">기기 안에서 계산한 모의 값</span>이고 리더보드 연동 시 점수만 전송합니다.</p>
+
+    <p style="margin-top:14px"><span class="k">결과 이미지 저장·공유(선택)</span><br>
+    클리어 하이라이트 카드를 저장하거나 공유할 때, 게임이 기기 안에서 만든 이미지가 <span class="k">이용자가 고른 저장 위치나 앱</span>으로 전달됩니다. 개발자는 이 이미지를 받지 않습니다.</p>
+
+    <p style="margin-top:14px"><span class="k">기기 기능</span><br>
+    게임은 피격·보스 연출에 쓰는 <span class="k">진동</span>, 플레이 중 화면이 꺼지지 않게 하는 <span class="k">화면 유지</span>, 광고·결제를 위한 <span class="k">네트워크 연결</span>만 사용합니다. 진동은 게임 내 설정에서 끌 수 있습니다.</p>
+
+    <p style="margin-top:14px"><span class="k">문의 메일</span><br>
+    이용자가 먼저 문의 메일을 보내면 <span class="k">이메일 주소와 문의 내용</span>을 확인해 답변드립니다. 이 정보는 문의 처리 목적으로만 사용합니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span>수집하지 않는 정보</h2>
+    <ul>
+      <li>이름, 주민등록번호, 전화번호, 주소, 연락처, 사진, 정밀 위치</li>
+      <li>마이크, 카메라 — 게임은 이 기능에 접근 권한을 요청하지 않습니다.</li>
+      <li>게임은 회원가입이 없어 별도의 아이디·비밀번호를 만들지 않습니다.</li>
+      <li>이용자 간 채팅·친구·거래 기능이 없어 다른 이용자에게 개인정보가 노출되지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span>보관 및 파기</h2>
+    <div class="items">
+      <div class="item"><p class="t">게임 진행 정보</p>
+        <div class="r"><span>보관 위치</span><b>이용자 기기</b></div>
+        <div class="r"><span>보관 기간</span>앱 삭제 시까지</div>
+        <div class="r"><span>파기 방법</span>앱 삭제·데이터 삭제</div></div>
+      <div class="item"><p class="t">구매 기록</p>
+        <div class="r"><span>보관 위치</span>이용자 기기 + Google Play</div>
+        <div class="r"><span>보관 기간</span>Google 정책에 따름</div>
+        <div class="r"><span>파기 방법</span>Google Play 계정에서 관리</div></div>
+      <div class="item"><p class="t">광고 ID</p>
+        <div class="r"><span>보관 위치</span>Google (개발자 미보관)</div>
+        <div class="r"><span>보관 기간</span>Google 정책에 따름</div>
+        <div class="r"><span>파기 방법</span>기기 설정에서 재설정·맞춤 광고 해제</div></div>
+      <div class="item"><p class="t">Play Games 점수</p>
+        <div class="r"><span>보관 위치</span>Google (개발자 미보관)</div>
+        <div class="r"><span>보관 기간</span>Google 정책에 따름</div>
+        <div class="r"><span>파기 방법</span>Play Games 계정에서 관리</div></div>
+      <div class="item"><p class="t">문의 메일</p>
+        <div class="r"><span>보관 위치</span>개발자 메일함</div>
+        <div class="r"><span>보관 기간</span>문의 처리 완료 후 1년 이내</div>
+        <div class="r"><span>파기 방법</span>목적 달성 시 삭제</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">4</span>제3자 제공 및 처리위탁</h2>
+    <div class="items">
+      <div class="item"><p class="t">Google LLC (AdMob)</p>
+        <div class="r"><span>목적</span>광고 게재</div>
+        <div class="r"><span>제공 항목</span>광고 ID, 기기·앱 정보, 대략적 지역, IP 주소</div></div>
+      <div class="item"><p class="t">Google LLC (Google Play 결제)</p>
+        <div class="r"><span>목적</span>인앱결제 처리</div>
+        <div class="r"><span>제공 항목</span>결제·영수증 정보(개발자 미보관)</div></div>
+      <div class="item"><p class="t">Google LLC (Google Play Games)</p>
+        <div class="r"><span>목적</span>리더보드·업적 표시</div>
+        <div class="r"><span>제공 항목</span>플레이어 ID, 게이머 태그, 게임 점수</div></div>
+    </div>
+    <p style="margin-top:12px">그 밖의 제3자에게 개인정보를 판매하거나 제공하지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">5</span>이용자의 권리</h2>
+    <ul>
+      <li><span class="k">맞춤 광고 끄기</span> : 기기 설정 → Google → 광고 → “맞춤 광고” 끄기 / 광고 ID 삭제</li>
+      <li><span class="k">저장 정보 삭제</span> : 기기 설정 → 애플리케이션 → 스타폴 서바이버 → 저장공간 → 데이터 삭제, 또는 앱 삭제</li>
+      <li><span class="k">구독·결제 관리</span> : Google Play → 결제 및 정기 결제 → 정기 결제에서 해지·관리</li>
+      <li><span class="k">문의·열람·정정 요청</span> : <a href="mailto:gibeom8733@gmail.com">gibeom8733@gmail.com</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">6</span>아동의 개인정보</h2>
+    <p>게임은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동임을 알면서 개인정보를 수집하지 않습니다. 보호자가 아동의 정보가 수집되었다고 판단하면 아래 문의처로 알려 주시면 확인 후 조치합니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">7</span>국외 이전</h2>
+    <p>광고·결제·리더보드 처리 과정에서 위 Google 서비스의 서버(미국 등)로 정보가 이전될 수 있으며, 이는 Google의 정책과 표준 계약 조항에 따라 처리됩니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">8</span>광고·분석 도구</h2>
+    <p>현재 게임이 사용하는 제3자 도구는 <span class="k">Google AdMob(광고)</span>과 <span class="k">Google Play 결제·Play Games</span>입니다. Firebase Analytics·Crashlytics 같은 별도의 분석·오류 수집 도구는 사용하지 않습니다.</p>
+    <p class="sub-t" style="margin-top:10px">앞으로 게임 품질 개선을 위한 분석 도구를 도입하면, 수집 항목과 목적을 이 방침에 먼저 적고 앱 업데이트와 함께 알립니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">9</span>안전성 확보 조치</h2>
+    <ul>
+      <li>게임은 HTTPS 통신만 사용하며, 평문(HTTP) 통신을 허용하지 않습니다.</li>
+      <li>개발자는 이용자의 게임 진행 정보를 자체 서버에 저장하지 않으므로 유출 위험을 최소화합니다.</li>
+      <li>게임이 저장하는 정보는 게임 실행에 필요한 항목으로 한정합니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">10</span>방침의 변경</h2>
+    <p>방침이 변경되면 시행일과 내용을 이 페이지에 적고, 중요한 변경은 게임 업데이트와 함께 앱 안에서도 알립니다.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">11</span>문의처</h2>
+    <p class="contact"><span class="k">개발자</span> Lucky Beast Studio<br>
+    <span class="k">이메일</span> <a href="mailto:gibeom8733@gmail.com">gibeom8733@gmail.com</a></p>
+    <p class="sub-t" style="margin-top:10px">개인정보 보호 관련 문의는 위 이메일로 보내 주시면 확인 후 답변드립니다.</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Lucky Beast Studio · 스타폴 서바이버 (Starfall Survivor)</p>
+  <p><a href="terms.html">이용약관</a> · <a href="data.html">계정·데이터 안내</a> · <a href="../index.html">럭키 비스트 정책</a></p>
+</footer>
+</body>
+</html>
